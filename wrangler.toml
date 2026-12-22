@@ -1,0 +1,9 @@
+name = "your-project-name"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-08-03"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "your_database_name"
+database_id = "your-d1-database-id"

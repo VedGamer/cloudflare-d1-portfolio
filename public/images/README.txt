@@ -1,0 +1,1 @@
+Add approved portfolio images here. Keep filenames simple, e.g. portrait.webp, project-preview.webp.
